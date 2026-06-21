@@ -1,0 +1,233 @@
+.curved-hero {
+  position: relative;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafb 100%);
+  padding: 60px 20px;
+  margin-bottom: 0;
+  overflow: hidden;
+}
+
+.curved-hero-pink-to-blue {
+  background: linear-gradient(135deg, #C2185B 0%, #e81b60 50%, #1A237E 100%);
+  color: white;
+}
+
+.curved-hero-pink-to-blue .curved-hero-title {
+  color: white;
+}
+
+.curved-hero-pink-to-blue .curved-hero-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.curved-hero-blue-to-cyan {
+  background: linear-gradient(135deg, #1A237E 0%, #0D47A1 100%);
+  color: white;
+}
+
+.curved-hero-blue-to-cyan .curved-hero-title {
+  color: white;
+}
+
+.curved-hero-blue-to-cyan .curved-hero-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.curved-hero-light {
+  background: linear-gradient(135deg, #ffffff 0%, #E3F2FD 100%);
+}
+
+.curved-hero-light .curved-hero-title {
+  color: #1A237E;
+}
+
+.curved-hero-light .curved-hero-subtitle {
+  color: rgba(26, 35, 126, 0.7);
+}
+
+.curved-hero-container {
+  max-width: 1200px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+  z-index: 1;
+}
+
+.curved-hero-content {
+  animation: slideInLeft 0.8s ease-out;
+}
+
+.curved-hero-image-wrapper {
+  position: relative;
+  animation: slideInRight 0.8s ease-out;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.curved-hero-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+
+.curved-hero-subtitle {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.6;
+  margin-bottom: 30px;
+  opacity: 0.9;
+  max-width: 500px;
+}
+
+.curved-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 32px;
+  background: linear-gradient(135deg, #C2185B, #e81b60);
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  box-shadow: 0 8px 24px rgba(194, 24, 91, 0.3);
+  border: 2px solid transparent;
+}
+
+.curved-hero-cta:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(194, 24, 91, 0.4);
+}
+
+.curved-hero-cta i {
+  transition: transform 0.3s ease;
+}
+
+.curved-hero-cta:hover i {
+  transform: translateX(4px);
+}
+
+.curved-hero-image {
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+  animation: imageFloat 3s ease-in-out infinite;
+}
+
+@keyframes imageFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.curved-divider {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  color: white;
+  z-index: 0;
+}
+
+.curved-hero-pink-to-blue .curved-divider {
+  color: white;
+}
+
+.curved-hero-blue-to-cyan .curved-divider {
+  color: #0D47A1;
+}
+
+.curved-hero-light .curved-divider {
+  color: #E3F2FD;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .curved-hero {
+    min-height: 400px;
+    padding: 40px 20px 80px;
+  }
+
+  .curved-hero-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .curved-hero-image-wrapper {
+    order: -1;
+  }
+
+  .curved-hero-title {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+  }
+
+  .curved-hero-subtitle {
+    font-size: clamp(0.9rem, 2vw, 1rem);
+  }
+
+  .curved-divider {
+    height: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .curved-hero {
+    min-height: 300px;
+    padding: 30px 15px 60px;
+  }
+
+  .curved-hero-container {
+    gap: 20px;
+  }
+
+  .curved-hero-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+
+  .curved-hero-subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+  }
+
+  .curved-hero-cta {
+    padding: 12px 24px;
+    font-size: 0.9rem;
+  }
+
+  .curved-divider {
+    height: 60px;
+  }
+}

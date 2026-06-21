@@ -1,0 +1,36 @@
+{
+  "name": "cleanpro",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.2.0",
+    "aos": "^2.3.4",
+    "axios": "^1.7.2",
+    "chart.js": "^4.5.1",
+    "date-fns": "^3.3.1",
+    "framer-motion": "^10.18.0",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.3.1",
+    "react-datepicker": "^9.1.0",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.80.0",
+    "react-icons": "^5.0.1",
+    "react-image-lightbox": "^5.1.4",
+    "react-medium-image-zoom": "^5.1.8",
+    "react-router-dom": "^6.22.3",
+    "recharts": "^3.8.1",
+    "swiper": "^11.1.4",
+    "typed.js": "^2.0.16",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "terser": "^5.48.0",
+    "vite": "^5.1.0"
+  }
+}
